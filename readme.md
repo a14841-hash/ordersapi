@@ -23,3 +23,6 @@ target_metadata = Base.metadata
 alembic revision --autogenerate -m "nome_migracão"
 # executar a migração
 alembic upgrade head
+
+# Dependencia
+# É uma funcao que vai ser passada como parametro para outra função
