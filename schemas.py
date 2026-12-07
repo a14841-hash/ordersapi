@@ -16,3 +16,10 @@ class OrderSchema(BaseModel):
 
     class config:
         from_attributes = True
+
+class loginSchema(BaseModel):
+    email: str
+    password: str
+
+    class config:
+        from_attributes = True
